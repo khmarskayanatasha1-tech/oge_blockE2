@@ -8154,3 +8154,480 @@ body > header h1,
     border-radius: 12px;
   }
 }
+
+/* =========================================================
+   THE SHOPPING EDIT — TEXTURE & STICKER PACK
+   VISUAL LAYER 4 · Y2K MAGAZINE COLLAGE
+========================================================= */
+
+/* 1. MULTI-LAYER GLITTER PAPER BACKGROUND */
+
+body {
+  background:
+    radial-gradient(ellipse at 5% 22%, rgba(255, 20, 147, .27), transparent 26%),
+    radial-gradient(ellipse at 94% 18%, rgba(134, 54, 220, .27), transparent 25%),
+    radial-gradient(ellipse at 10% 85%, rgba(63, 209, 218, .24), transparent 24%),
+    radial-gradient(ellipse at 90% 82%, rgba(255, 165, 84, .23), transparent 23%),
+    linear-gradient(135deg, #fbd2e9, #e8d8ff 46%, #d2f2ff 75%, #ffdeed);
+  background-attachment: fixed;
+}
+
+/* Repeating glitter dots and diagonal fabric texture */
+
+body::before {
+  opacity: .8;
+  mix-blend-mode: screen;
+  background-image:
+    radial-gradient(circle, rgba(255,255,255,.95) 1.5px, transparent 2.5px),
+    radial-gradient(circle, rgba(255,255,255,.78) 2px, transparent 3px),
+    radial-gradient(circle, rgba(240,60,158,.35) 1px, transparent 2px),
+    repeating-linear-gradient(
+      135deg,
+      rgba(255,255,255,.12) 0,
+      rgba(255,255,255,.12) 1px,
+      transparent 1px,
+      transparent 9px
+    );
+  background-size:
+    31px 31px,
+    83px 83px,
+    57px 57px,
+    18px 18px;
+  background-position:
+    0 0,
+    21px 17px,
+    11px 33px,
+    0 0;
+}
+
+/* 2. DECORATIVE FLOATING STARS ON THE PAGE BACKGROUND */
+
+body::after {
+  content: "✧      ✦      ✧";
+  position: fixed;
+  z-index: -1;
+  right: 2%;
+  bottom: 8%;
+  color: rgba(255,255,255,.72);
+  font-size: clamp(30px, 5vw, 65px);
+  letter-spacing: .2em;
+  pointer-events: none;
+  text-shadow:
+    0 0 7px #fff,
+    0 0 20px rgba(255,255,255,.9),
+    0 0 35px rgba(237,22,139,.45);
+}
+
+/* 3. CHROME EFFECT FOR THE HEADER EDGES */
+
+body > header,
+.site-header {
+  background-image:
+    repeating-linear-gradient(
+      115deg,
+      rgba(255,255,255,.10) 0 1px,
+      transparent 1px 14px
+    ),
+    radial-gradient(
+      circle at 10% 20%,
+      rgba(255,255,255,.38),
+      transparent 19%
+    ),
+    radial-gradient(
+      circle at 85% 90%,
+      rgba(255,255,255,.22),
+      transparent 21%
+    ),
+    linear-gradient(
+      115deg,
+      #ff168e,
+      #ed5bb5 29%,
+      #a34ce2 65%,
+      #287bff
+    );
+  box-shadow:
+    0 5px 0 #f7a9d2,
+    0 9px 0 #d9c2e8,
+    0 17px 35px rgba(104,35,109,.27),
+    inset 0 0 0 2px rgba(255,255,255,.35);
+}
+
+/* 4. TAPE STRIPS AROUND THE TOP MASTHEAD */
+
+body > header,
+.site-header {
+  outline: 1px solid rgba(255,255,255,.8);
+  outline-offset: 4px;
+}
+
+/* 5. MAIN NAVIGATION — STICKER FRAME */
+
+body > header nav:not([data-subnav]),
+body > nav:not([data-subnav]),
+.main-nav {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  background:
+    radial-gradient(circle, rgba(231,112,179,.16) 1px, transparent 2px),
+    linear-gradient(135deg, #fff5fb, #f0e2ff 55%, #e1f7ff);
+  background-size: 15px 15px, auto;
+  border: 2px solid #fff;
+  box-shadow:
+    0 0 0 2px #eeb3d5,
+    0 7px 0 rgba(183,94,164,.16),
+    0 14px 28px rgba(109,55,120,.15);
+}
+
+/* Little decorative stickers outside the menu */
+
+body > header nav:not([data-subnav])::before,
+body > nav:not([data-subnav])::before,
+.main-nav::before {
+  content: "✦ GLAM CLUB ✦";
+  position: absolute;
+  z-index: 3;
+  top: -16px;
+  left: 24px;
+  padding: 6px 12px;
+  color: #fff;
+  background: linear-gradient(120deg, #ed168b, #9d43d2);
+  border: 2px solid #fff;
+  border-radius: 4px;
+  box-shadow: 2px 3px 0 rgba(90,45,115,.2);
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: .14em;
+  transform: rotate(-3deg);
+  pointer-events: none;
+}
+
+body > header nav:not([data-subnav])::after,
+body > nav:not([data-subnav])::after,
+.main-nav::after {
+  content: "★ YOUR STYLE ERA ★";
+  position: absolute;
+  z-index: 3;
+  right: 24px;
+  bottom: -13px;
+  padding: 5px 11px;
+  color: #68417d;
+  background: linear-gradient(120deg, #fff, #ffd8ec, #d9eaff);
+  border: 2px solid #fff;
+  border-radius: 4px;
+  box-shadow: 2px 3px 0 rgba(90,45,115,.15);
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: .1em;
+  transform: rotate(2deg);
+  pointer-events: none;
+}
+
+/* 6. PAGE SHEET — SUBTLE PRINTED-PAPER TEXTURE */
+
+.page {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+
+  background:
+    radial-gradient(circle at 12px 12px, rgba(241,111,177,.075) 1px, transparent 1.7px) 0 0 / 24px 24px repeat padding-box,
+    radial-gradient(circle at 12px 12px, rgba(123,104,197,.055) 1px, transparent 1.7px) 12px 12px / 24px 24px repeat padding-box,
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(135deg, #ff50a8, #b879ed, #58c8ff, #43d5be, #ffbd65, #ff50a8) border-box;
+}
+
+/* Shimmering page corner decorations */
+
+.page::before {
+  content: "✧";
+  position: absolute;
+  z-index: 2;
+  top: -17px;
+  left: 24px;
+  color: #fff;
+  background: linear-gradient(135deg, #ff43a2, #a54bdb);
+  border: 2px solid #fff;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  font-size: 21px;
+  box-shadow: 0 3px 9px rgba(128,52,134,.22);
+  pointer-events: none;
+}
+
+.page::after {
+  content: "★";
+  position: absolute;
+  z-index: 2;
+  right: 24px;
+  bottom: -17px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(135deg, #46c9df, #7a8df4);
+  border: 2px solid #fff;
+  border-radius: 50%;
+  font-size: 17px;
+  box-shadow: 0 3px 9px rgba(66,109,177,.2);
+  pointer-events: none;
+}
+
+/* 7. HOME — A SCRAPBOOK / MAGAZINE PAGE */
+
+#page-home {
+  background:
+    radial-gradient(circle at 15px 15px, rgba(245,79,164,.08) 1px, transparent 2px) 0 0 / 24px 24px repeat,
+    linear-gradient(145deg, #fff, #fff9fd 54%, #f7f1ff);
+}
+
+/* Sticker on the top edge of the home page */
+
+#page-home::before {
+  content: "Y2K GLAM EDITION  •  VOL. 01";
+  position: absolute;
+  z-index: 5;
+  top: 16px;
+  right: 45px;
+  padding: 9px 14px;
+  color: #fff;
+  background: linear-gradient(110deg, #ff168e, #a34ce2, #398eff);
+  border: 2px solid #fff;
+  border-radius: 4px;
+  box-shadow: 3px 4px 0 rgba(107,48,122,.18);
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: .14em;
+  transform: rotate(3deg);
+}
+
+#page-home::after {
+  content: "SHOP SMART  ✧  LOOK GLAM";
+  position: absolute;
+  z-index: 5;
+  left: 26px;
+  bottom: 28px;
+  padding: 8px 13px;
+  color: #643a73;
+  background: linear-gradient(110deg, #fff, #ffe2f0, #e4e0ff);
+  border: 2px solid #fff;
+  box-shadow: 2px 4px 0 rgba(115,63,129,.15);
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: .12em;
+  transform: rotate(-3deg);
+  pointer-events: none;
+}
+
+/* 8. HOME HERO — PRINTED GLOSSY PAPER */
+
+#page-home .home-hero,
+#page-home .hero {
+  background-image:
+    radial-gradient(circle, rgba(255,255,255,.75) 1px, transparent 2px),
+    radial-gradient(circle, rgba(235,90,166,.075) 1px, transparent 2px),
+    linear-gradient(135deg, #fff, #fffafd 60%, #f5efff);
+  background-size: 35px 35px, 19px 19px, auto;
+  border: 3px solid #fff;
+  box-shadow:
+    0 0 0 3px #efa5d0,
+    0 11px 0 rgba(192,111,175,.12),
+    0 18px 35px rgba(104,50,112,.14);
+}
+
+/* 9. COVER IMAGE — CHROME FRAME AND WASHI TAPE */
+
+#page-home .hero-cover {
+  position: relative;
+  background:
+    repeating-linear-gradient(
+      135deg,
+      rgba(255,255,255,.42) 0 3px,
+      transparent 3px 12px
+    ),
+    linear-gradient(135deg, #fff, #ffbadd, #bd96e9, #a8e7ff);
+  border: 4px solid #fff;
+  outline: 2px solid #e29bc9;
+  outline-offset: 3px;
+  box-shadow:
+    0 0 0 6px rgba(255,255,255,.6),
+    0 12px 22px rgba(115,50,116,.2);
+}
+
+#page-home .hero-cover::before {
+  content: "✦ LIMITED EDITION ✦";
+  position: absolute;
+  z-index: 4;
+  top: -13px;
+  left: 22px;
+  padding: 6px 11px;
+  color: #673c7d;
+  background: linear-gradient(90deg, #fff, #ffd9ed, #dcd7ff);
+  border: 1px solid #fff;
+  box-shadow: 2px 3px 0 rgba(112,60,120,.14);
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: .13em;
+  transform: rotate(-4deg);
+}
+
+/* 10. SECTION TITLES — TAPE AND COLOUR STRIPES */
+
+.page-heading {
+  background:
+    repeating-linear-gradient(
+      135deg,
+      rgba(255,255,255,.22) 0 2px,
+      transparent 2px 11px
+    ),
+    radial-gradient(circle at 85% 25%, rgba(255,255,255,.65), transparent 22%),
+    linear-gradient(120deg, #ffadd5, #e9b5f4 42%, #b6c8ff 75%, #a4eaff);
+}
+
+.page-heading h1 {
+  text-shadow: 0 2px 0 rgba(255,255,255,.4);
+}
+
+/* 11. COLOURED MAGAZINE DIVIDERS */
+
+hr,
+.editorial-divider {
+  height: 5px;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #ff3f9f 0 18px,
+      #a65de1 18px 36px,
+      #58c5ed 36px 54px,
+      #54d4bd 54px 72px,
+      #ffd06e 72px 90px
+    );
+  border: 1px solid #fff;
+  border-radius: 20px;
+  box-shadow: 0 2px 0 rgba(120,60,130,.13);
+}
+
+/* 12. GLAM FRAMES AROUND SECTION INTRODUCTIONS */
+
+.homework-intro,
+.grammar-bank-hero,
+#page-review .review-hero {
+  background-image:
+    radial-gradient(circle, rgba(255,255,255,.38) 1.5px, transparent 2.2px),
+    linear-gradient(125deg, #ff8cc8, #d390ee 55%, #7ec9f4);
+  background-size: 23px 23px, auto;
+  border: 3px solid #fff;
+  border-bottom: 7px solid #ab71bc;
+  box-shadow:
+    0 5px 0 rgba(177,83,151,.14),
+    0 14px 28px rgba(107,53,120,.16);
+}
+
+/* 13. STICKER-LIKE SMALL LABELS */
+
+.homework-label,
+.homework-task-label,
+.hw-reading-topline,
+.review-task-label,
+.grammar-bank-level {
+  border: 2px solid #fff;
+  border-radius: 4px;
+  box-shadow:
+    2px 3px 0 rgba(104,49,112,.16),
+    inset 0 1px 0 rgba(255,255,255,.4);
+}
+
+/* 14. WHITE EXERCISE CARDS — KEEP THEM READABLE */
+
+.homework-question,
+.review-question,
+.bank-question,
+.hg-question,
+.homework-reading-question,
+.homework-grammar-question,
+.review-choice-question,
+.review-fill-question {
+  background-color: #fff;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255,255,255,.98),
+      rgba(255,251,254,.98)
+    );
+  color: #302630;
+}
+
+/* 15. CHROME-LIKE INPUT FOCUS */
+
+.page input:focus,
+.page textarea:focus,
+.page select:focus {
+  outline: 2px solid #ec55a3;
+  outline-offset: 2px;
+  box-shadow:
+    0 0 0 4px rgba(255,113,184,.12),
+    inset 0 1px 2px rgba(110,60,110,.06);
+}
+
+/* 16. EXTRA GLITTER ON IMAGES */
+
+.page img {
+  border: 3px solid #fff;
+  outline: 1px solid rgba(211,120,183,.55);
+  outline-offset: 2px;
+  box-shadow:
+    0 0 0 5px rgba(255,255,255,.45),
+    0 8px 18px rgba(90,48,103,.18);
+}
+
+/* 17. TEXT SELECTION — PINK HIGHLIGHT */
+
+::selection {
+  color: #fff;
+  background: #e72c91;
+}
+
+/* 18. MOBILE DECORATION CONTROL */
+
+@media (max-width: 650px) {
+  #page-home::before {
+    top: 8px;
+    right: 12px;
+    font-size: 7px;
+    padding: 6px 8px;
+  }
+
+  #page-home::after {
+    left: 12px;
+    bottom: 13px;
+    font-size: 7px;
+  }
+
+  .page::before {
+    left: 12px;
+    top: -12px;
+  }
+
+  .page::after {
+    right: 12px;
+    bottom: -12px;
+  }
+
+  body > header nav:not([data-subnav])::before,
+  body > nav:not([data-subnav])::before,
+  .main-nav::before {
+    left: 12px;
+    font-size: 8px;
+  }
+
+  body > header nav:not([data-subnav])::after,
+  body > nav:not([data-subnav])::after,
+  .main-nav::after {
+    right: 12px;
+    font-size: 7px;
+  }
+}
