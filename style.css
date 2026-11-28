@@ -7068,3 +7068,566 @@ a:focus-visible {
     transition-duration: .01ms !important;
   }
 }
+
+/* =========================================================
+   THE SHOPPING EDIT — McBLING / MAXIMUM GLAM
+   VISUAL LAYER 2
+   Paste BELOW the previous visual layer
+========================================================= */
+
+/* 1. BOLDER COLOUR PALETTE */
+
+:root {
+  --mc-hot-pink: #ff1493;
+  --mc-fuchsia: #e6007e;
+  --mc-bubblegum: #ff75bd;
+  --mc-purple: #8d36cf;
+  --mc-lilac: #c58aff;
+  --mc-electric-blue: #3478ff;
+  --mc-aqua: #42d9e8;
+  --mc-turquoise: #00bfae;
+  --mc-orange: #ff9a42;
+  --mc-yellow: #ffe66d;
+  --mc-lime: #c9ef5b;
+  --mc-silver: #c9cbd7;
+  --mc-ink: #351d3c;
+}
+
+/* 2. MORE SATURATED PAGE BACKGROUND */
+
+body {
+  background:
+    radial-gradient(ellipse at 2% 12%, rgba(255, 20, 147, .24), transparent 25%),
+    radial-gradient(ellipse at 98% 8%, rgba(141, 54, 207, .25), transparent 24%),
+    radial-gradient(ellipse at 4% 92%, rgba(66, 217, 232, .20), transparent 24%),
+    radial-gradient(ellipse at 97% 85%, rgba(255, 154, 66, .16), transparent 22%),
+    linear-gradient(135deg, #f8d8ec 0%, #e8ddff 38%, #d9f3ff 70%, #ffe1ef 100%);
+}
+
+/* Large soft glossy colour spots */
+
+body::after {
+  content: "✦";
+  position: fixed;
+  z-index: -1;
+  top: 16%;
+  right: 2%;
+  color: rgba(255, 20, 147, .12);
+  font-size: clamp(100px, 17vw, 230px);
+  line-height: 1;
+  pointer-events: none;
+  text-shadow:
+    -72vw 48vh 0 rgba(141, 54, 207, .08),
+    -15vw 78vh 0 rgba(0, 191, 174, .10);
+}
+
+/* 3. HEADER — MAGAZINE MASTHEAD */
+
+body > header,
+.site-header {
+  background:
+    linear-gradient(115deg, rgba(255,255,255,.25), transparent 34%),
+    linear-gradient(135deg,
+      #ed0784 0%,
+      #ff3eae 27%,
+      #9c3be2 62%,
+      #287bff 100%);
+  border: 2px solid #fff;
+  border-bottom: 7px solid #c8b7d9;
+  box-shadow:
+    0 5px 0 #f7a9d2,
+    0 12px 0 rgba(141, 54, 207, .13),
+    0 18px 35px rgba(111, 40, 130, .25);
+}
+
+/* Top strip */
+
+body > header::before,
+.site-header::before {
+  content: "★ GLAMOUR  •  SHOPPING  •  FASHION  •  STYLE  •  GLAMOUR  ★";
+  margin-bottom: 25px;
+  padding: 10px 12px;
+  color: #4a2d59;
+  background:
+    repeating-linear-gradient(
+      115deg,
+      #ffffff 0 24px,
+      #f7d8ec 24px 48px,
+      #d8eaff 48px 72px,
+      #f2e3ff 72px 96px
+    );
+  border-bottom: 2px solid rgba(255,255,255,.95);
+  font-size: 10px;
+  font-weight: 1000;
+  letter-spacing: .22em;
+}
+
+body > header h1,
+.site-header h1,
+.site-header .brand,
+.site-header .logo {
+  color: #fff;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(30px, 5vw, 56px);
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: .035em;
+  text-shadow:
+    2px 2px 0 #a60070,
+    4px 4px 0 #7b38aa,
+    0 0 12px rgba(255,255,255,.85),
+    0 7px 20px rgba(45, 16, 75, .35);
+}
+
+/* 4. MAIN NAVIGATION — MULTICOLOUR BUTTONS */
+
+button[data-page],
+a[data-page] {
+  border: 2px solid #fff;
+  border-bottom-width: 5px;
+  border-radius: 12px;
+  box-shadow:
+    0 3px 0 rgba(92, 48, 105, .17),
+    inset 0 1px 0 rgba(255,255,255,.9);
+  font-weight: 900;
+  text-shadow: 0 1px 0 rgba(255,255,255,.4);
+}
+
+/* Alternate colours across the main menu */
+
+button[data-page]:nth-of-type(7n + 1),
+a[data-page]:nth-of-type(7n + 1) {
+  color: #fff;
+  background: linear-gradient(145deg, #ff73bb, #ec168d);
+}
+
+button[data-page]:nth-of-type(7n + 2),
+a[data-page]:nth-of-type(7n + 2) {
+  color: #fff;
+  background: linear-gradient(145deg, #bd8aff, #8539ce);
+}
+
+button[data-page]:nth-of-type(7n + 3),
+a[data-page]:nth-of-type(7n + 3) {
+  color: #173c70;
+  background: linear-gradient(145deg, #a4eaff, #58b6ff);
+}
+
+button[data-page]:nth-of-type(7n + 4),
+a[data-page]:nth-of-type(7n + 4) {
+  color: #064e4b;
+  background: linear-gradient(145deg, #9cf5e8, #30c9b9);
+}
+
+button[data-page]:nth-of-type(7n + 5),
+a[data-page]:nth-of-type(7n + 5) {
+  color: #663b12;
+  background: linear-gradient(145deg, #ffe99b, #ffb64f);
+}
+
+button[data-page]:nth-of-type(7n + 6),
+a[data-page]:nth-of-type(7n + 6) {
+  color: #49366e;
+  background: linear-gradient(145deg, #e6d2ff, #b995ef);
+}
+
+button[data-page]:nth-of-type(7n + 7),
+a[data-page]:nth-of-type(7n + 7) {
+  color: #fff;
+  background: linear-gradient(145deg, #ff9bcf, #f04e9b);
+}
+
+button[data-page]:hover,
+a[data-page]:hover {
+  color: #fff;
+  background: linear-gradient(135deg, #ff1493, #7437e8, #247cff);
+  border-color: #fff;
+  transform: translateY(-4px) rotate(-1.5deg) scale(1.035);
+  box-shadow:
+    0 0 0 2px #fff,
+    0 7px 18px rgba(225, 28, 145, .35);
+}
+
+button[data-page].active,
+a[data-page].active {
+  color: #fff;
+  background: linear-gradient(135deg, #ff008c, #a62be0, #477bff);
+  border: 2px solid #fff;
+  border-bottom: 5px solid #733b9c;
+  box-shadow:
+    0 0 0 3px rgba(255,255,255,.95),
+    0 0 18px rgba(255, 20, 147, .48),
+    0 7px 16px rgba(112, 46, 145, .25);
+}
+
+/* 5. SUBNAV — CANDY COLOURS */
+
+nav[data-subnav],
+.subnav {
+  background:
+    linear-gradient(110deg,
+      rgba(255, 226, 242, .97),
+      rgba(231, 220, 255, .97),
+      rgba(213, 242, 255, .97));
+  border: 2px solid #fff;
+  box-shadow:
+    0 5px 0 rgba(179, 108, 166, .16),
+    0 9px 23px rgba(113, 62, 125, .10);
+}
+
+button[data-subpage] {
+  border: 2px solid #fff;
+  border-bottom-width: 4px;
+  box-shadow: inset 0 1px 0 #fff;
+}
+
+button[data-subpage]:nth-of-type(6n + 1) {
+  color: #fff;
+  background: linear-gradient(135deg, #ff5dab, #ed168b);
+}
+
+button[data-subpage]:nth-of-type(6n + 2) {
+  color: #fff;
+  background: linear-gradient(135deg, #bd82f5, #853fd1);
+}
+
+button[data-subpage]:nth-of-type(6n + 3) {
+  color: #174e80;
+  background: linear-gradient(135deg, #a7eaff, #65bdff);
+}
+
+button[data-subpage]:nth-of-type(6n + 4) {
+  color: #075b51;
+  background: linear-gradient(135deg, #a4f5e6, #4dd2bc);
+}
+
+button[data-subpage]:nth-of-type(6n + 5) {
+  color: #69400f;
+  background: linear-gradient(135deg, #fff0a0, #ffc265);
+}
+
+button[data-subpage]:nth-of-type(6n + 6) {
+  color: #49366e;
+  background: linear-gradient(135deg, #ebd7ff, #bda0f2);
+}
+
+button[data-subpage].active {
+  color: #fff;
+  background: linear-gradient(135deg, #ed0784, #843ad2, #377aff);
+  border: 2px solid #fff;
+  border-bottom: 4px solid #63328a;
+  box-shadow: 0 0 0 2px #fff, 0 5px 14px rgba(174, 45, 148, .28);
+}
+
+/* 6. PAGE — WHITE MAGAZINE CANVAS WITH COLOUR EDGE */
+
+.page {
+  background:
+    linear-gradient(#ffffff, #ffffff) padding-box,
+    linear-gradient(135deg,
+      #ff50a8,
+      #b879ed,
+      #58c8ff,
+      #43d5be,
+      #ffbd65,
+      #ff50a8) border-box;
+  border: 3px solid transparent;
+  border-radius: 24px;
+  box-shadow:
+    0 0 0 4px rgba(255,255,255,.58),
+    0 13px 35px rgba(116, 51, 123, .13);
+}
+
+/* 7. PAGE TITLE — EDITORIAL COVER STRIPE */
+
+.page-heading {
+  background:
+    linear-gradient(120deg,
+      rgba(255,255,255,.22),
+      transparent 30%),
+    linear-gradient(115deg,
+      #ffacd4 0%,
+      #f5b7f0 31%,
+      #c8adff 62%,
+      #9bdfff 100%);
+  border: 3px solid #fff;
+  border-bottom: 7px solid #c89acb;
+  border-radius: 20px;
+  box-shadow:
+    0 5px 0 rgba(208, 118, 176, .18),
+    0 13px 25px rgba(135, 74, 136, .16);
+}
+
+.page-heading::before {
+  content: "✦ ISSUE № 01  •  SHOPPING SPECIAL ✦";
+  position: absolute;
+  top: 15px;
+  right: 17px;
+  z-index: 2;
+  padding: 7px 12px;
+  color: #fff;
+  background: linear-gradient(135deg, #ef0785, #9439cd);
+  border: 2px solid #fff;
+  border-radius: 30px;
+  box-shadow: 0 3px 9px rgba(104, 45, 113, .2);
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: .12em;
+}
+
+.page-heading h1 {
+  background: linear-gradient(100deg, #7d2366 0%, #d60078 37%, #6f38b7 75%, #236bc3 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #923a81;
+  text-shadow: none;
+  font-weight: 900;
+}
+
+.page-heading .eyebrow {
+  display: inline-block;
+  padding: 6px 11px;
+  color: #fff;
+  background: linear-gradient(90deg, #e90082, #8e42ce);
+  border: 1px solid #fff;
+  border-radius: 5px;
+  box-shadow: 2px 3px 0 rgba(105, 50, 117, .2);
+}
+
+@media (max-width: 600px) {
+  .page-heading::before {
+    position: relative;
+    top: auto;
+    right: auto;
+    display: inline-block;
+    margin-bottom: 12px;
+  }
+}
+
+/* 8. SECTION CARDS — KEEP EXERCISES WHITE */
+
+.card,
+.home-card,
+.content-card,
+.placeholder-panel,
+.homework-intro {
+  border: 2px solid #fff;
+  box-shadow:
+    0 0 0 1px rgba(223, 172, 207, .65),
+    0 8px 20px rgba(111, 64, 116, .09);
+}
+
+.placeholder-panel,
+.homework-intro {
+  background:
+    linear-gradient(130deg, #fff3fa, #f0e2ff 55%, #e0f5ff);
+  border-left: 7px solid #ed4ca0;
+}
+
+/* A coloured top stripe on exercise cards, without changing their white background */
+
+.homework-task,
+.hw-reading-card,
+.hg-task,
+.review-task,
+.grammar-bank-task,
+.hw-word-task {
+  position: relative;
+  overflow: hidden;
+  border-top: 5px solid #f36aaa;
+}
+
+.homework-task:nth-of-type(4n + 2),
+.hw-reading-card:nth-of-type(4n + 2),
+.hg-task:nth-of-type(4n + 2),
+.review-task:nth-of-type(4n + 2),
+.grammar-bank-task:nth-of-type(4n + 2),
+.hw-word-task:nth-of-type(4n + 2) {
+  border-top-color: #a56be2;
+}
+
+.homework-task:nth-of-type(4n + 3),
+.hw-reading-card:nth-of-type(4n + 3),
+.hg-task:nth-of-type(4n + 3),
+.review-task:nth-of-type(4n + 3),
+.grammar-bank-task:nth-of-type(4n + 3),
+.hw-word-task:nth-of-type(4n + 3) {
+  border-top-color: #45bddb;
+}
+
+.homework-task:nth-of-type(4n + 4),
+.hw-reading-card:nth-of-type(4n + 4),
+.hg-task:nth-of-type(4n + 4),
+.review-task:nth-of-type(4n + 4),
+.grammar-bank-task:nth-of-type(4n + 4),
+.hw-word-task:nth-of-type(4n + 4) {
+  border-top-color: #e9b34c;
+}
+
+/* 9. DECORATIVE TAGS */
+
+.homework-label,
+.homework-task-label,
+.hw-reading-topline,
+.homework-grammar-label,
+.review-task-label,
+.checklist-cover-label {
+  display: inline-block;
+  padding: 6px 10px;
+  color: #fff;
+  background: linear-gradient(100deg, #f0168f, #a243ca);
+  border: 1px solid #fff;
+  border-radius: 5px;
+  box-shadow: 2px 3px 0 rgba(112, 54, 117, .15);
+  letter-spacing: .12em;
+}
+
+/* 10. BUTTONS — GLOSSY AND JUICY */
+
+.homework-check-btn,
+.hw-reading-check,
+.hg-check,
+.hw-word-check,
+.review-check-button,
+.grammar-bank-check,
+button:not([data-page]):not([data-subpage]) {
+  box-shadow:
+    0 4px 0 #9e4d91,
+    0 7px 15px rgba(169, 57, 134, .18),
+    inset 0 1px 0 rgba(255,255,255,.65);
+}
+
+.homework-check-btn:hover,
+.hw-reading-check:hover,
+.hg-check:hover,
+.hw-word-check:hover,
+.review-check-button:hover,
+.grammar-bank-check:hover {
+  filter: saturate(1.25) brightness(1.04);
+  transform: translateY(-3px) scale(1.015);
+}
+
+/* 11. COLOURFUL CHECKLIST AND PROGRESS */
+
+#page-checklist .checklist-cover {
+  background:
+    linear-gradient(120deg, rgba(255,255,255,.3), transparent 45%),
+    linear-gradient(120deg, #fa64ae, #bd80e7 56%, #65c9f4);
+  border: 3px solid #fff;
+  box-shadow: 0 8px 0 #c88ac2, 0 15px 25px rgba(126, 62, 134, .18);
+}
+
+#page-checklist .checklist-cover h2,
+#page-checklist .checklist-cover p,
+#page-checklist .checklist-cover-label {
+  color: #fff;
+  text-shadow: 0 2px 8px rgba(91, 38, 101, .25);
+}
+
+#page-checklist #checklist-progress-fill {
+  background: linear-gradient(90deg, #ff1493, #9f45d2, #3478ff, #36cbbb);
+}
+
+/* 12. REVIEW HERO — MORE MAGAZINE-STYLE */
+
+#page-review .review-hero {
+  background:
+    radial-gradient(circle at 88% 18%, rgba(255,255,255,.6), transparent 20%),
+    linear-gradient(120deg, #ff73b7, #cf80eb 52%, #75caff);
+  border: 3px solid #fff;
+  border-bottom: 7px solid #a87acb;
+  box-shadow: 0 6px 0 rgba(185, 92, 173, .16), 0 14px 28px rgba(113, 61, 133, .18);
+}
+
+#page-review .review-hero h2,
+#page-review .review-hero > p,
+#page-review .review-kicker {
+  color: #fff;
+  text-shadow: 0 2px 8px rgba(85, 35, 101, .18);
+}
+
+#page-review .review-kicker {
+  background: rgba(255,255,255,.18);
+  display: inline-block;
+  padding: 6px 10px;
+  border: 1px solid rgba(255,255,255,.7);
+  border-radius: 4px;
+}
+
+#page-review .review-score-card {
+  border: 2px solid #fff;
+  box-shadow: 0 5px 0 rgba(105, 61, 126, .12);
+}
+
+/* 13. IMAGE FRAMES — MAGAZINE CUTOUT LOOK */
+
+#page-home img,
+.page img,
+.home-card img,
+.content-card img {
+  border: 3px solid #fff;
+  box-shadow:
+    0 0 0 1px rgba(181, 108, 164, .45),
+    0 7px 17px rgba(93, 52, 99, .16);
+}
+
+#page-home img:nth-of-type(even),
+.page img:nth-of-type(even) {
+  box-shadow:
+    0 0 0 3px #d8c0ff,
+    0 7px 17px rgba(93, 52, 99, .15);
+}
+
+/* 14. MAGAZINE-STYLE LINK HIGHLIGHT */
+
+.page a:not(.button):not([data-page]) {
+  color: #c01682;
+  font-weight: 700;
+  text-decoration-color: #ed8dc0;
+  text-decoration-thickness: 2px;
+}
+
+.page a:not(.button):not([data-page]):hover {
+  color: #6539b3;
+  text-decoration-color: #8e68dc;
+}
+
+/* 15. FOOTER — GLAMOUR STRIP */
+
+body > footer,
+.site-footer,
+footer {
+  background:
+    repeating-linear-gradient(
+      110deg,
+      transparent 0 42px,
+      rgba(255,255,255,.09) 42px 44px
+    ),
+    linear-gradient(110deg, #e90083, #9a3ed0 55%, #287cff);
+  border-top: 5px solid #fff;
+  border-bottom: 5px solid #c5a5df;
+  box-shadow:
+    0 -5px 0 rgba(220, 122, 184, .14),
+    0 -12px 27px rgba(117, 54, 123, .15);
+}
+
+/* 16. RESPONSIVE TUNING */
+
+@media (max-width: 760px) {
+  .page-heading {
+    background:
+      linear-gradient(130deg, #ffb9dd, #d7bafa 58%, #b8e4ff);
+  }
+
+  button[data-page],
+  a[data-page] {
+    border-radius: 10px;
+  }
+
+  .page {
+    box-shadow:
+      0 0 0 2px rgba(255,255,255,.7),
+      0 8px 22px rgba(116, 51, 123, .12);
+  }
+}
