@@ -10300,3 +10300,139 @@ button[data-subpage].active {
     max-height: 560px;
   }
 }
+
+/* =========================================
+   PREPARE 5 UNIT 1 — FULL TWO-COLUMN TASK
+========================================= */
+
+.photo-task-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 1fr);
+  align-items: stretch;
+  gap: 25px;
+}
+
+/* LEFT COLUMN */
+
+.photo-task-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 20px;
+  min-width: 0;
+  padding: 8px 0;
+}
+
+.photo-task-question {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 13px;
+}
+
+.photo-task-question textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.photo-task-copy .audio-player-card {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 17px;
+  background: #eaf6fc;
+  border: 1px solid #b9d9eb;
+  border-left: 5px solid #318fca;
+  border-radius: 9px;
+}
+
+.photo-task-copy .audio-player-card h4 {
+  margin: 0 0 12px;
+  color: #286d9c;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 19px;
+}
+
+.photo-task-copy .audio-player-card p {
+  line-height: 1.65;
+}
+
+.photo-task-copy .drive-audio {
+  display: block;
+  width: 100%;
+  height: 80px;
+  border: 0;
+  border-radius: 8px;
+  background: #fff;
+}
+
+/* MATCH THE SPEAKERS */
+
+.photo-task-matching {
+  width: 100%;
+  min-width: 0;
+}
+
+.photo-task-matching .task-card {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+.photo-task-matching select,
+.photo-task-matching input {
+  max-width: 100%;
+}
+
+/* RIGHT COLUMN — FULL PHOTO */
+
+.photo-task-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  align-self: stretch;
+  min-width: 0;
+  padding: 13px;
+  background: #e9f4fb;
+  border: 3px solid #fff;
+  outline: 1px solid #93c4df;
+  box-shadow: 0 6px 0 rgba(68, 139, 179, .15);
+}
+
+.photo-task-visual img {
+  display: block;
+  width: auto !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: 850px;
+  object-fit: contain !important;
+  object-position: top center;
+  padding: 0 !important;
+  border: 0 !important;
+  outline: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* MOBILE */
+
+@media (max-width: 760px) {
+  .photo-task-layout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .photo-task-visual {
+    grid-row: 2;
+    justify-content: center;
+  }
+
+  .photo-task-visual img {
+    max-height: 650px;
+  }
+
+  .photo-task-copy {
+    grid-row: 1;
+  }
+}
