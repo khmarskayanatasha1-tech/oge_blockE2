@@ -6469,3 +6469,602 @@ a {
     align-items: flex-start;
   }
 }
+
+/* =========================================================
+   THE SHOPPING EDIT — Y2K / McBLING VISUAL REDESIGN
+   GLOBAL DESIGN LAYER · VERSION 2.0
+   Add at the very end of style.css
+========================================================= */
+
+/* 1. GLOBAL COLOUR PALETTE */
+
+:root {
+  --bling-pink: #ff4fa3;
+  --bling-hot: #ef1686;
+  --bling-light: #ffd5e9;
+  --bling-pale: #fff0f8;
+  --bling-lilac: #c5a5ff;
+  --bling-purple: #7751b5;
+  --bling-blue: #83caff;
+  --bling-silver: #d9dce6;
+  --bling-chrome: #eef0f7;
+  --bling-dark: #38243b;
+  --bling-text: #49364a;
+  --bling-muted: #806b82;
+  --bling-white: #ffffff;
+
+  --bling-shadow:
+    0 12px 30px rgba(145, 68, 119, .13),
+    0 3px 8px rgba(91, 61, 110, .08);
+
+  --bling-gloss:
+    linear-gradient(
+      145deg,
+      #ffffff 0%,
+      #ffe7f3 27%,
+      #f7c4df 48%,
+      #ffffff 62%,
+      #e6d9f3 100%
+    );
+}
+
+/* 2. PAGE BACKGROUND */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  color: var(--bling-text);
+
+  background:
+    radial-gradient(
+      ellipse at 8% 8%,
+      rgba(255, 255, 255, .95) 0%,
+      transparent 27%
+    ),
+    radial-gradient(
+      ellipse at 92% 18%,
+      rgba(197, 165, 255, .34) 0%,
+      transparent 30%
+    ),
+    radial-gradient(
+      ellipse at 10% 85%,
+      rgba(255, 79, 163, .15) 0%,
+      transparent 28%
+    ),
+    radial-gradient(
+      ellipse at 92% 78%,
+      rgba(131, 202, 255, .22) 0%,
+      transparent 28%
+    ),
+    linear-gradient(
+      135deg,
+      #f9eaf4 0%,
+      #f3eafa 45%,
+      #fceaf3 100%
+    );
+  background-attachment: fixed;
+}
+
+/* Subtle glitter texture */
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .42;
+
+  background-image:
+    radial-gradient(circle, #ffffff 1.2px, transparent 1.7px),
+    radial-gradient(circle, rgba(210, 117, 170, .5) 1px, transparent 1.6px),
+    radial-gradient(circle, rgba(255, 255, 255, .9) 2px, transparent 2.5px);
+
+  background-size:
+    42px 42px,
+    67px 67px,
+    109px 109px;
+
+  background-position:
+    0 0,
+    19px 24px,
+    54px 12px;
+}
+
+/* 3. MAIN HEADER — GLOSSY MAGAZINE COVER */
+
+body > header,
+.site-header {
+  position: relative;
+  z-index: 5;
+  overflow: hidden;
+  padding: 28px clamp(15px, 4vw, 48px);
+
+  color: #ffffff;
+
+  background:
+    radial-gradient(
+      ellipse at 15% 0%,
+      rgba(255, 255, 255, .5),
+      transparent 32%
+    ),
+    linear-gradient(
+      125deg,
+      #e91c88 0%,
+      #fa60ae 36%,
+      #c28be5 72%,
+      #91c8ff 100%
+    );
+
+  border: 1px solid rgba(255, 255, 255, .8);
+  border-bottom: 4px solid rgba(255, 255, 255, .7);
+  box-shadow:
+    0 8px 0 rgba(183, 107, 157, .16),
+    0 14px 35px rgba(122, 64, 117, .2);
+}
+
+/* Decorative magazine top strip */
+
+body > header::before,
+.site-header::before {
+  content: "✦ THE SHOPPING EDIT ✦ Y2K FASHION CLUB ✦ BLOCK Д ✦";
+  display: block;
+  margin: -28px calc(clamp(15px, 4vw, 48px) * -1) 23px;
+  padding: 8px 12px;
+
+  color: #663b68;
+  background:
+    linear-gradient(
+      90deg,
+      #f7edf7,
+      #ffffff,
+      #e4d7f0,
+      #ffffff,
+      #f8d7e9
+    );
+
+  border-bottom: 1px solid rgba(255,255,255,.9);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .2em;
+  text-align: center;
+}
+
+/* Decorative sparkle on the header */
+
+body > header::after,
+.site-header::after {
+  content: "✧";
+  position: absolute;
+  right: 4%;
+  top: 28%;
+  color: rgba(255, 255, 255, .75);
+  font-size: clamp(65px, 10vw, 135px);
+  line-height: 1;
+  pointer-events: none;
+  text-shadow: 0 0 20px rgba(255,255,255,.8);
+}
+
+/* Header brand */
+
+body > header h1,
+.site-header h1,
+.site-header .brand,
+.site-header .logo {
+  color: #ffffff;
+  text-shadow:
+    0 2px 0 rgba(112, 45, 98, .28),
+    0 4px 15px rgba(89, 32, 90, .25);
+}
+
+/* 4. MAIN NAVIGATION */
+
+body > header nav:not([data-subnav]),
+body > nav:not([data-subnav]),
+.main-nav {
+  position: relative;
+  z-index: 6;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 20px auto;
+  padding: 13px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,.92),
+      rgba(248,226,242,.92)
+    );
+
+  border: 1px solid #ffffff;
+  border-radius: 22px;
+  box-shadow:
+    0 6px 0 rgba(174, 104, 151, .12),
+    0 12px 25px rgba(115, 70, 107, .13);
+}
+
+/* Main navigation buttons */
+
+button[data-page],
+a[data-page] {
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+
+  min-height: 42px;
+  padding: 10px 17px;
+
+  color: #754564;
+  background:
+    linear-gradient(
+      180deg,
+      #ffffff 0%,
+      #fff1f8 55%,
+      #f7d8e9 100%
+    );
+
+  border: 1px solid #e8bfd5;
+  border-bottom: 3px solid #d5a5c1;
+  border-radius: 13px;
+
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .02em;
+  text-decoration: none;
+  cursor: pointer;
+
+  box-shadow: 0 3px 7px rgba(132, 72, 111, .09);
+
+  transition:
+    transform .2s ease,
+    box-shadow .2s ease,
+    background .2s ease,
+    color .2s ease;
+}
+
+button[data-page]:hover,
+a[data-page]:hover {
+  color: #ffffff;
+  background: linear-gradient(135deg, #ff55a8, #c17ce3);
+  border-color: #ffffff;
+  border-bottom-color: #a64e96;
+  transform: translateY(-3px) rotate(-1deg);
+  box-shadow: 0 7px 15px rgba(197, 74, 145, .25);
+}
+
+button[data-page].active,
+a[data-page].active {
+  color: #ffffff;
+  background: linear-gradient(135deg, #e91686, #a952c5);
+  border-color: #ffffff;
+  border-bottom-color: #8d3c86;
+  box-shadow:
+    0 0 0 3px rgba(255,255,255,.8),
+    0 6px 15px rgba(184, 54, 133, .26);
+}
+
+/* 5. MAIN PAGE FRAME */
+
+.page {
+  position: relative;
+  margin: 25px auto 40px;
+  padding: clamp(16px, 3vw, 34px);
+
+  background: rgba(255, 255, 255, .72);
+  border: 1px solid rgba(255, 255, 255, .95);
+  border-radius: 25px;
+
+  box-shadow:
+    0 10px 35px rgba(117, 75, 120, .09),
+    inset 0 1px 0 rgba(255,255,255,.95);
+}
+
+/* 6. PAGE HEADINGS */
+
+.page-heading {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 28px;
+  padding: clamp(22px, 4vw, 42px);
+
+  background:
+    radial-gradient(
+      circle at 90% 15%,
+      rgba(255,255,255,.9),
+      transparent 21%
+    ),
+    linear-gradient(
+      120deg,
+      #ffe0ef 0%,
+      #f4d8f4 50%,
+      #dceaff 100%
+    );
+
+  border: 1px solid #ffffff;
+  border-radius: 20px;
+  box-shadow: var(--bling-shadow);
+}
+
+/* Magazine decoration */
+
+.page-heading::after {
+  content: "✧ ✦";
+  position: absolute;
+  right: 20px;
+  bottom: 4px;
+  color: rgba(190, 96, 158, .32);
+  font-size: clamp(35px, 6vw, 70px);
+  letter-spacing: .08em;
+  pointer-events: none;
+}
+
+.page-heading .eyebrow,
+.eyebrow {
+  color: #bb4385;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+
+.page-heading h1 {
+  position: relative;
+  z-index: 1;
+  margin: 7px 0 12px;
+
+  color: #71385d;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(30px, 5vw, 48px);
+  line-height: 1.1;
+
+  text-shadow: 0 2px 0 rgba(255,255,255,.8);
+}
+
+.page-heading > p:not(.eyebrow) {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+  color: #684f65;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* 7. SUBNAVIGATION — INTERNAL TABS */
+
+nav[data-subnav],
+.subnav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 9px;
+  margin: 22px 0 28px;
+  padding: 12px;
+
+  background: linear-gradient(135deg, #f7e7f2, #eee6fa);
+  border: 1px solid #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 5px 15px rgba(103, 65, 110, .08);
+}
+
+button[data-subpage] {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 39px;
+  padding: 9px 15px;
+
+  color: #754765;
+  background: #ffffff;
+  border: 1px solid #e6c6d9;
+  border-bottom: 3px solid #d5a5c1;
+  border-radius: 11px;
+
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+
+  transition: all .2s ease;
+}
+
+button[data-subpage]:hover {
+  color: #ffffff;
+  background: linear-gradient(135deg, #f65ba7, #bd83e3);
+  transform: translateY(-2px);
+}
+
+button[data-subpage].active {
+  color: #ffffff;
+  background: linear-gradient(135deg, #e91d89, #a765c6);
+  border-color: #ffffff;
+  border-bottom-color: #914c9c;
+  box-shadow: 0 4px 12px rgba(181, 66, 143, .2);
+}
+
+/* 8. DECORATIVE EDITORIAL DIVIDERS */
+
+hr,
+.editorial-divider {
+  height: 2px;
+  border: 0;
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #f18bbd,
+      #c2a2eb,
+      #93cafa,
+      transparent
+    );
+  margin: 30px 0;
+}
+
+/* 9. HOME PAGE — MORE EDITORIAL */
+
+#page-home .hero,
+#page-home .home-hero,
+#page-home .hero-cover {
+  border: 2px solid #ffffff;
+  border-radius: 22px;
+  box-shadow:
+    0 0 0 5px rgba(239, 168, 208, .28),
+    0 12px 30px rgba(118, 72, 115, .16);
+}
+
+#page-home img {
+  border-radius: 13px;
+}
+
+#page-home .card,
+#page-home .home-card {
+  background: rgba(255,255,255,.94);
+  border: 1px solid #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 7px 20px rgba(116, 72, 110, .09);
+}
+
+/* 10. LINKS */
+
+a {
+  color: #b52e82;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color .2s ease;
+}
+
+a:hover {
+  color: #6d47b0;
+}
+
+/* 11. FOOTER */
+
+body > footer,
+.site-footer,
+footer {
+  position: relative;
+  overflow: hidden;
+  margin-top: 40px;
+  padding: 28px 20px;
+
+  color: #ffffff;
+  text-align: center;
+
+  background:
+    linear-gradient(
+      110deg,
+      #d9278d,
+      #a565ca 55%,
+      #7b9ddb
+    );
+
+  border-top: 4px solid #ffffff;
+  box-shadow: 0 -7px 25px rgba(130, 73, 123, .12);
+}
+
+body > footer::before,
+.site-footer::before {
+  content: "✦ ✧ ✦ THE SHOPPING EDIT ✦ ✧ ✦";
+  display: block;
+  margin-bottom: 10px;
+  color: rgba(255,255,255,.85);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .2em;
+}
+
+/* 12. GENERAL BUTTON DETAILS */
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #8e64c6;
+  outline-offset: 3px;
+}
+
+/* 13. RESPONSIVE */
+
+@media (max-width: 760px) {
+  body > header,
+  .site-header {
+    padding: 20px 14px;
+  }
+
+  body > header nav:not([data-subnav]),
+  body > nav:not([data-subnav]),
+  .main-nav {
+    gap: 7px;
+    padding: 9px;
+    border-radius: 15px;
+  }
+
+  button[data-page],
+  a[data-page] {
+    flex: 1 1 calc(33.333% - 8px);
+    min-height: 42px;
+    padding: 9px 7px;
+    font-size: 11px;
+  }
+
+  .page {
+    margin: 15px 9px 28px;
+    padding: 13px;
+    border-radius: 18px;
+  }
+
+  .page-heading {
+    padding: 22px 17px;
+    border-radius: 16px;
+  }
+
+  nav[data-subnav],
+  .subnav {
+    justify-content: flex-start;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding: 9px;
+  }
+
+  button[data-subpage] {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 420px) {
+  button[data-page],
+  a[data-page] {
+    flex: 1 1 calc(50% - 8px);
+  }
+
+  .page-heading h1 {
+    font-size: 29px;
+  }
+}
+
+/* 14. ACCESSIBILITY — REDUCE ANIMATION */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
